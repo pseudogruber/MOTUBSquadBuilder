@@ -4043,6 +4043,51 @@
 							]
 						},
 						{
+							"id": "q&a-he-man-with-battlecat",
+							"title": "He-Man with Battle Cat",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "Lead by Example Skill"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: He-Man and Battle-Cat ability **Lead by example** states: any ally within 12\" can use this skill as their own. He-Man interrupts this ally's activation or interruption. During this interruption He-Man can move in any direction."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: It works like this:"
+			                    },
+								{
+									"type": "orderedList",
+									"items": [
+										"Stratos starts his activation.",
+										"Stratos is within 12\" from He-Man, so he spends 2 (of his own) {Mana} to use He-Man's **Lead by Example** ability.",
+										"He-Man Interrupts Stratos (and can move in any direction - not necessary towards Stratos). All other rules of interruption still apply.",
+										"After He-Man is done with the interruption, Stratos can resume his activation."
+									]
+								}
+							]
+						},
+						{
+							"id": "q&a-jet-pack",
+							"title": "Jet Pack",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "Jet Pack and Focused Speed"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If the character is focused, can they use the second (focused) {Speed} value for jumping?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: No, you always use the base value."
+			                    }
+							]
+						},
+						{
 							"id": "q&a-move-action",
 							"title": "Movement and Move Action",
 							"blocks": [
@@ -4181,6 +4226,14 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Yes."
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Does Ram Man's Ramming Speed affect all enemy characters that are within two hexes of the path he takes, or only those who are within two hexes at his end location?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: The intention for this ability is to only affect characters at the end location."
 								}
 							]
 						},
@@ -4399,6 +4452,22 @@
 										"No.",
 										"No."
 									]
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Hook Attachment and Laser Attachment**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Trap Jaw may equip one {Ranged weapon}, one {Armour} , and three {Trinket}. As a result, he shouldn't arm himself with the **Hook Attachment** because it's a {Melee weapon}?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: The **Hook Attachment** card states that it must be equipped and doesn't use a melee weapon slot. Trap Jaw's skill **Weapon Swap** allows him to replace his 'Hook' to 'Laser Attachment'. (At the start of the game, equip Trap Jaw with Hook attachment as it says in the setup instructions. During the game, he has access to a Skill that lets him replace the Hook attachment to a Laser attachment. Consider it like two sides of the same equipment piece if you have to.)"
 								}
 							]
 						},
