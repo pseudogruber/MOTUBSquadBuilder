@@ -3933,6 +3933,24 @@
 							]
 						},
 						{
+							"id": "q&a-buzz-off-short-axe",
+							"title": "Buzz-Off and Short Axe",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Hero in the Sky Movement**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Buzz-Off plays 'Hero in the Sky' skill, therefore he can jump one hex. Could he jump onto a hex that contains any special terrain? (fly and would move above the special terrain, where he would remain until it was his next turn)"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: No. Buzz-Off jumps only 1 hex at a time so he can not move over most terrain using this ability."
+								}
+							]
+						},
+						{
 							"id": "q&a-cover",
 							"title": "Cover",
 							"blocks": [
@@ -4280,6 +4298,51 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Skills are not affected by cover."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Skills and LOS**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: It has been said previously that all passive and active skills require LOS to work, for example:"
+								},
+								{
+									"type": "unorderedList",
+									"items": [
+										"He-Man's **Lead by example** skill says 'any ally within 12 inches can use this skill.' The assumption there is that the ally must be in He-Man's Line of sight as well as being within range, correct? Similarly, Scareglow's **Fearsome Presence** states 'if any character ends their activation or interruption within 2 hexes from Scareglow...' and this skill would also require LOS making it possible to sneak up on Scareglow from behind terrain?",
+										"Stratos **Leader of Avion** skill specifically states it does not require line of sight, even though it requires one to select a target.",
+										"However, Man-at-Arms has the **Master Tactician** skill, which states 'the next activated ally this round gains 2 mana.' It has been said that this skill specifically doesn't require line-of-sight.",
+										"So if under normal circumstances skills require LOS, but these two specific skills don't, is there an easy way to determine when a skill DOES NOT require line of sight? Is it perhaps when the skill doesn't specify a range?",
+										"Moving on, still dealing with skills, it has been stated that a character should turn to face the target when a skill requires one to select a target or test against the stat of a character. So, going back to Scareglow and his **Fearsome Presence**, he would have to turn to face the character that ended movement within 2 hexes from him in order for the skill to take effect as it involves a test, correct? However, for Mer-Man's **Instant Puddle** he does not need to turn to face the hex where he is placing the puddle, because he is not targeting a character?",
+										"Additionally, if the skill targets numerous characters, such as Ram Man's **Ramming Speed**, he does not have to change facing at all, correct?"
+									]
+								},
+								{
+									"type": "paragraph",
+									"text": "All that being so, is it correct that:"
+								},
+								{
+									"type": "orderedList",
+									"items": [
+										"Stinkor's **Evil Master of Odors**, which effects all characters within a certain range, DOES require line of sight for targets to be affected, but DOESN'T require Stinkor to change his facing.",
+										"Stinkor's **Stinking Delight** skill triggers 'when any character gains a curse', even if that character is not in Stinkor's line of sight, and Stinkor does not have to change his facing?"
+									]
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}:"
+								},
+								{
+									"type": "orderedList",
+									"items": [
+										"**Line of Sight**: Rulebook p.25: 'If a skill refers to the character or a group of characters within a given range, all of those characters **have to be in line of sight** of the character that is resolving the skill.' **Whenever a skill refers to a character within a specific range, it requires LOS. In other cases, it does not.** For example, Man-At-Arms **Master Tactician** and Buzz-Off's **Hero in the Sky** doesn't specify a range, so they do not require LoS. Also, remember that **enemies in the rear arc of the character are still in that character's LoS**. Even if a character stands behind Scareglow, they still suffer the consequences of a **Fearsome Presence**. If there is a high obstacle between them, the character is safe.",
+										"**Facing**: Rulebook p.25: Some skills may require a target. For such an effect, the target must be in line of sight of the character that is resolving the skill, and that character must be rotated to face the target. This one is especially confusing. As a rule of thumb, whenever a skill requires you to choose a target, your character has to face that target. Skills like **Evil Master of Odors** or **Ramming Speed** work automatically. You do not choose their targets, so you don't have to change the character's facing."
+									]
 								}
 							]
 						},
@@ -4326,6 +4389,42 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: When Sorceress casts a spell attack during an interruption, this spell benefits from bonuses reserved for skill test. For example: **Golden Disk of Knowledge** will provide an extra die for that attack."
+								}
+							]
+						},
+						{
+							"id": "q&a-stratos-and-flamethrower",
+							"title": "Stratos and Flamethrower",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "To the Sky! Skill - movement over obstacles and terrain"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: When Stratos is adjacent to a high obstacle (and not engaged), he can spent 2 {Mana} to jump over it with two hexes?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: This is correct. Stratos would play **To the Sky** if he isn't engaged, spend 2 {Mana} to jump 2 hexes over the High obstacle."
+								}
+							]
+						},
+						{
+							"id": "q&a-stinkor-stink-gun",
+							"title": "Stinkor and Stink Gun",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Evil Master of Odors Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Does Evil Master of Odors skill affect all characters within 1 Hex + (1 per {Mana}). Does this also affects friendly characters?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes. He is very smelly."
 								}
 							]
 						},
@@ -4425,7 +4524,7 @@
 						},
 						{
 							"id": "q&a-trap-jaw-hook-attachement",
-							"title": "Trap-Jaw and Hook attachment",
+							"title": "Trap Jaw and Hook attachment",
 							"blocks": [
 								{
 									"type": "paragraph",
@@ -4463,11 +4562,27 @@
 								},
 								{
 									"type": "paragraph",
-									"text": "{Question}: Trap Jaw may equip one {Ranged weapon}, one {Armour} , and three {Trinket}. As a result, he shouldn't arm himself with the **Hook Attachment** because it's a {Melee weapon}?"
+									"text": "{Question}: Trap Jaw may equip one {Ranged attack}, one {Armour} , and three {Trinket}. As a result, he shouldn't arm himself with the **Hook Attachment** because it's a {Melee attack}?"
 								},
 								{
 									"type": "paragraph",
 									"text": "{Answer}: The **Hook Attachment** card states that it must be equipped and doesn't use a melee weapon slot. Trap Jaw's skill **Weapon Swap** allows him to replace his 'Hook' to 'Laser Attachment'. (At the start of the game, equip Trap Jaw with Hook attachment as it says in the setup instructions. During the game, he has access to a Skill that lets him replace the Hook attachment to a Laser attachment. Consider it like two sides of the same equipment piece if you have to.)"
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Hook Attachment and Grappling Hook movement**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: If Trap Jaw uses his Grappling Hook skill to move, will a Lava Pit terrain stop him?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: No, since he is jumping."
 								}
 							]
 						},
@@ -4505,6 +4620,24 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: This skill is passive, therefore it can be used as soon as target receives a debuff, even if Tri-Klop isn't an active character. Imagine a situation like this: Evil-Lyn is an active character and successfully uses **Dark Presence** against Ram-Man. If Tri-Klops is in range, he can immediately use Optic Blast (remember, this is a passive ability and using it doesn't count as an action), after that Evil-Lyn continues her activation."
+								}
+							]
+						},
+						{
+							"id": "q&a-whiplash-electro-shocker-spear",
+							"title": "Whiplash and Electro Shocker Spear",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Electro Shocker Spear and Focus**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: How does the Electro Shocker Spear interact with Overwatch (if at all)? Is the ranged attack considered for triggering Overwatch if the character is focused? Is the ranged option even considered if the character is not focused (similar to a spell weapon where the character does not have enough mana to attack)?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Electro Shocker Spear does not increase the range of the Overwatch even if Whiplash has focus."
 								}
 							]
 						}
