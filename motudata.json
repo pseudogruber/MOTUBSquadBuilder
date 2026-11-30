@@ -3968,6 +3968,10 @@
 								},
 								{
 									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
 									"text": "**Cover and Obstacles**"
 								},
 								{
@@ -3977,6 +3981,22 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Yes, you ignore the whole model of the obstacle. (if an attacking character is adjacent to eny hex of the obstacle model, it ignores the entire obstacle model for the purposes of Line of Sight and Cover)"
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Cover and Exploding Dice**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Does Cover affect the Scope of exploding dice?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: No, the Scope of exploding dice cannot be modified by game effects. (only specific rules from cards, such as 'Phodanitum Bar')"
 								}
 							]
 						},
@@ -3995,6 +4015,48 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: Yes, it does."
+			                    }
+							]
+						},
+						{
+							"id": "q&a-exploding-dice",
+							"title": "Exploding Dice",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**For dice rolled due to explosions, each result of five or higher is a success. This cannot be modified by game effects.** (Rulebook p.13)"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Electronic Sword of Power, Calamity, Flamethrower and Exploding dice Scope"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Question}: With the Electronic Sword of Power / Calamity / Flamethrower, the Scope success of exploded dice is still 5? Or is it just 6?"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Answer}: The Scope of exploding dice is Always 5, regardless what the scope was before exploding."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Exploding dice + Cover"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If exploding dice have a Scope of five, and Cover also decreases Scope, does that mean an exploding die needs to hit a 6 in order to succeed in a cover situation?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Nope, the Scope of Exploding dice can't be modified."
 			                    }
 							]
 						},
@@ -4039,6 +4101,53 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Glory cards do not count towards the 5 card limit."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Fate and Glory cards - Bonuses - Effect Timing**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: A fate card is played. A character (without focus token at first) is then activated, and two more fate cards are activated for their bonuses: F43: Gain a Focus, then F35: If this character had a Focus at the beginning of this activation or interruption, gain 1 Action and 1 Mana."
+								},
+								{
+									"type": "paragraph",
+									"text": "Is it possible to choose this 1{AP} and 1{Mana} bonus of the F35 fate card?"
+								},
+								{
+									"type": "paragraph",
+									"text": "The proposition of answer was based on the sequence of the Activation Phase (page 10 of the rule book):"
+								},
+								{
+									"type": "orderedList",
+									"items": [
+										"'Select Cards",
+										"Activate Character",
+										"Resolve Card",
+										"Perform Actions",
+										"End Activation"
+									]
+								},
+								{
+									"type": "paragraph",
+									"text": "The idea was that the beginning of the activation was on the sub-phase 2., the bonuses on the sub-phase 4., so it’s not possible to get this bonus of the F35 Fate card."
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Correct."
+								},
+								{
+									"type": "unorderedList",
+									"items": [
+										"'The beginning of this activation' refers to Phase 2",
+										"A bonus of the initial fate/glory card is resolved in phase 3.",
+										"Effects ‘upon activation’ are resolved between phases 3 and 4.",
+										"Bonuses of any additional fate/glory cards are resolved in phase 4."
+									]
 								}
 							]
 						},
@@ -4057,6 +4166,18 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: Yes, focus is discarded after the first test and the bonus from those items no longer applies."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Focus and Electronic Sword of Power / Calamity - Flamethrower*"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: With items such as Electronic Sword of Power, which state: **roll dice normally but only succeed on results of 6**, if the target chooses to go to sixes, but has Focus? Does the Scope to Succeed remains to be 6, or would the threshold be lowered to 5 because of the Focus?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: No, they still need sixes."
 			                    }
 							]
 						},
@@ -4398,7 +4519,7 @@
 							"blocks": [
 								{
 									"type": "paragraph",
-									"text": "To the Sky! Skill - movement over obstacles and terrain"
+									"text": "**To the Sky! Skill - movement over obstacles and terrain**"
 								},
 								{
 									"type": "paragraph",
@@ -4407,6 +4528,22 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: This is correct. Stratos would play **To the Sky** if he isn't engaged, spend 2 {Mana} to jump 2 hexes over the High obstacle."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Flamethrower - Range and Line of Sight**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Do all other characters within 2 hexes of the target have to be within 8\" of Stratos as well to get hit by the Flamethrower?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: This weapon affects the target and all characters within 2 hexes from them. Targets' defence tests only succeed on results of 6. So yea, only the initial target is limited by the range of the weapon. You can even use this secondary attack, to attack someone who would be behind a wall for the Stratos - you just need to make sure that there is a line of sight and 2 hexes from the initial target."
 								}
 							]
 						},
