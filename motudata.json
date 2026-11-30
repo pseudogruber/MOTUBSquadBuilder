@@ -4255,6 +4255,29 @@
 							]
 						},
 						{
+							"id": "q&a-mega-blaster",
+							"title": "Mega Blaster",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "{Question}: Does the -2 Dice effect concern the {Strength} Test or should I decrease the number of Successes from the {Strength} test by 2?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: It decreases the number of dice in the attack test, not in the strength test. Mega Blaster works like this:"
+			                    },
+								{
+									"type": "orderedList",
+									"items": [
+										"He-Man has a perception of 3",
+										"Mega Blaster decreases this number by 2. So He-Man will roll just 1 base dice",
+										"Now he is performing a {Strength} test, that can provide him with a maximum of 5 extra dice",
+										"1 base dice + up to 5 extra dice. So in the case of He-Man, Mega Blaster can roll up to 6 dice."
+									]
+								}
+							]
+						},
+						{
 							"id": "q&a-man-at-arms-arm-cannon",
 							"title": "Man-At-Arms and Arm Cannon",
 							"blocks": [
@@ -4316,7 +4339,7 @@
 								},
 								{
 									"type": "paragraph",
-									"text": "\u00A0"
+									"text": "-"
 								},
 								{
 									"type": "paragraph",
@@ -4329,6 +4352,22 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Yes, you are correct."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Rulebook errata (p.21)**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Would an active skill, (such as Tri-Klops Gammavision), be able to trigger an interruption while a character is on Overwatch?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Skill tests do not affect a range of overwatch. You trigger overwatch only when the enemy is within range of your ranged weapon, or you can reach them with a single move action."
 								}
 							]
 						},
@@ -4596,6 +4635,18 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: No. That's a really cool idea, but it's not how it is supposed to work."
+								},
+								{
+									"type": "paragraph",
+									"text": "**Warrior Goddess Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Teelas **Warrior Goddess**: 'Allies within 8\" can reroll up to 2 dice during their skill test'. Does this skill affect He-Mans's **I have the power**?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Teela's skill does not affect He-Man's **I have the power**. Teela's Warrior Goddess allows rerolls during *Skill Tests**. If He-Man uses his 'I have the Power' to re-roll dice of an **attack test**, it still counts as an attack test."
 								}
 							]
 						},
