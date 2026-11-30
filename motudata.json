@@ -4084,6 +4084,18 @@
 							"blocks": [
 								{
 									"type": "paragraph",
+									"text": "**Additional card Bonuses**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: It is my understanding that during a character's turn, if you play additional fate cards you only get one of the bonuses, but not the extra {AP} nor {Mana} from the top of the additional card?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: This is correct."
+								},
+								{
+									"type": "paragraph",
 									"text": "**Fate Deck Empty**"
 								},
 								{
@@ -4148,6 +4160,48 @@
 										"Effects ‘upon activation’ are resolved between phases 3 and 4.",
 										"Bonuses of any additional fate/glory cards are resolved in phase 4."
 									]
+								},
+								{
+									"type": "paragraph",
+									"text": "**Glory cards and player hand**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Do Glory cards count as Fate cards while held them in hand because if yes, a player would hold 7 fate cards at the start of the game and could only replenish cards if their overall hand card number would fall under 5?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Glory cards do not count as fate cards when a player holds them."
+								},
+								{
+									"type": "paragraph",
+									"text": "**Glory cards and discard pile**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Do played glory cards go to the same discard pile as standard fate cards? If yes, can they return to the deck or hand via certain effects (like fate card effects)?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Glory Cards go o a different discard pile."
+								}
+							]
+						},
+						{
+							"id": "q&a-fisto-metal-fist",
+							"title": "Fisto and Metal Fist",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Metal Fist**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Do all of Fistos attacks after moving cost one AP less, or just the first one?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Only the first one."
 								}
 							]
 						},
@@ -4209,6 +4263,28 @@
 							]
 						},
 						{
+							"id": "q&a-hover-robot",
+							"title": "Hover Robot",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**No weapons?**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: The backsides of the character cards of the Hover Robots allow only Trinkets to be equipped on them. There is NO {Melee attack}, {Ranged attack} or {Spell attack} icon on the character cards' backsides. Is that somehow intentional?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Yes, it's on purpose. Remember that any character can use a basic melee attack even if they don't have a weapon, also some weapons don't require a slot."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "Rulebook p.17: If a character does not have an equipped melee weapon, they can perform a melee attack using their fists. Such an attack is treated as an attack made with a melee weapon and uses the character’s base strength value. If the test results in one or more successes, the attack applies one wound."
+			                    }
+							]
+						},
+						{
 							"id": "q&a-jet-pack",
 							"title": "Jet Pack",
 							"blocks": [
@@ -4223,6 +4299,32 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: No, you always use the base value."
+			                    }
+							]
+						},
+						{
+							"id": "q&a-line-of-sight-los",
+							"title": "Line of Sight (LOS)",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Skills, Weapons, Items and Line of Sight**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "Abilities is a term only used for Weapons. Characters and items have skills, and whether or not a skill requires LOS depends on whether you have to choose a target and/or if the target is within a specific range (it does not necessarily depend on whether or not it costs mana). Skills that don't require you to select a target within a range do not require LOS. The Horn of Evil is an item that has a skill that states 'CHOOSE an on ongoing effect within 16 inches. It is not removed during the next cleanup phase.'"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**LoS** (Rulebook p.25): If a skill refers to the character of a group of characters within a given range, all of those characters have to be in line of sight of the character that is resolving the skill. Whenever a skill refers to a character within a specific range, it requires LoS. In other cases, it does not. For example Man-At-Arms 'Master Tactician' and Buzz-Off's 'Hero in the Sky' doesn't specify a range, so they do not require LoS. Also, remember that enemies in the rear arc of the character are still in that character's LoS. Even if a character stand behind Scareglow, they still suffer the consequences of a 'Fearsome Presence'. If there is a high obstacle between them, the character is safe."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Facing**: From the same page: Some skills may require a target. For such an effect, the target must be in line of sight of the character that is resolving the skill, and that character must be rotated to face the target. This one is especially confusing. As a rule of thumb, whenever a skill requires you to choose a target, your character has to face that target. Skills like **Evil Master of Odors** or **Ramming Speed** work automatically. You do not choose their targets, so you don't have to change the character's facing."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "So, to use the horn, you pay two mana, you select one buff or debuff on a character in LOS within 16 inches (so, they could be any distance UP TO 16 inches away, which is a massive range), or any mark in LOS on the battlefield within 16 inches, you turn your character to face that target, and then the effect stays in play for an additional round."
 			                    }
 							]
 						},
@@ -4368,6 +4470,22 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Skill tests do not affect a range of overwatch. You trigger overwatch only when the enemy is within range of your ranged weapon, or you can reach them with a single move action."
+								},
+								{
+									"type": "paragraph",
+									"text": "**Overwatch and Fate/Glory cards**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: when interruption happens, the interrupting character receives 1AP and can use of the the three actions by the rules. That's clear. My question is if the first fate/glory card that would be possibly played during the interruption would award the 'above' (AP/MP) and the rest only the lower bonuses, or any/all cards played during overwatch interruption would award just the bonuses from the lower portion of the card? I hope the question is clear enough. Also, below the quote from the official FAQ, what confused us is the word 'additional':"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Quote}: **Additional** fate and glory cards played during a character activation or interruption only grant one of the two bonuses shown on the bottom part of the card."
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: This text in FAQ should be rephrased. The first fate/glory card played during the interruption still only awards you the lower bonuses."
 								}
 							]
 						},
@@ -4548,7 +4666,25 @@
 								},
 								{
 									"type": "paragraph",
-									"text": "{Answer}: When Sorceress casts a spell attack during an interruption, this spell benefits from bonuses reserved for skill test. For example: **Golden Disk of Knowledge** will provide an extra die for that attack."
+									"text": "{Answer}: When Sorceress casts a spell attack during an interruption, this spell benefits from bonuses reserved for skill test. For example: **Golden Disk of Knowledge** (the character skill tests gain +1 die) will provide an extra die for that attack."
+								}
+							]
+						},
+						{
+							"id": "q&a-spell-of-protection",
+							"title": "Spell of Protection",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Spell of protection during interruptions**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can I use this during an interruption on an ally? Interruption rules just mention that attacks that target an enemy must target the interrupted character"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes, you can."
 								}
 							]
 						},
@@ -4656,6 +4792,22 @@
 							"blocks": [
 								{
 									"type": "paragraph",
+									"text": "**Crater**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: If a Crater is placed on hexes occupied by both allies and enemies, which player moves their characters first?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: The player who placed the Crater chooses who moves first."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
 									"text": "**Platforms and Ladders: Pushing/Pulling**"
 								},
 								{
@@ -4668,6 +4820,10 @@
 								},
 								{
 									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
 									"text": "**Special terrain usage**"
 								},
 								{
@@ -4677,6 +4833,10 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Yes, any faction can use them."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
 								},
 								{
 									"type": "paragraph",
@@ -4707,6 +4867,36 @@
 										"No, teleporters (like any special terrain) for a purpose of movement use rules of high obstacles, so you can't end any movement on them.",
 										"No - As above, you can't stand on it."
 									]
+								}
+							]
+						},
+						{
+							"id": "q&a-tests",
+							"title": "Tests",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Is defence test mandatory**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: If the attack test scores no Successes, does the target have to perform a defence test? (if not, does the defending character lose the Focus)?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: The defending character has to take a defence test anyway."
+								},
+								{
+									"type": "paragraph",
+									"text": "**Rerolls**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can already re-rolled die can be re-rolled again (e.g. reroll a die from abilities and then the same die by spending a {Mana}).?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes. Dice that were rerolled for free can be rerolled again for mana."
 								}
 							]
 						},
