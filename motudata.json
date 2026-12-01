@@ -4001,6 +4001,20 @@
 							]
 						},
 						{
+							"id": "q&a-eldritch-book-of-spells",
+							"title": "Eldritch Book of Spells",
+							"blocks": [
+																{
+									"type": "paragraph",
+									"text": "{Question}: Does the ability only work once or would multiple extra attacks be possible if the first extra attack takes out a second model?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Yes, multiple attacks are possible."
+			                    }
+							]
+						},
+						{
 							"id": "q&a-Equipment",
 							"title": "Equipment",
 							"blocks": [
@@ -4259,7 +4273,15 @@
 										"He-Man Interrupts Stratos (and can move in any direction - not necessary towards Stratos). All other rules of interruption still apply.",
 										"After He-Man is done with the interruption, Stratos can resume his activation."
 									]
-								}
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: 'Lead by Example' Skill states that during his iterruption, He-man can move in any direction. Does that mean he can just move or could he also attack if he uses aditional fate cards?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Yes, he can attack, but during interruptions, a he can only attack the interrupted character. In that case, it will be one of He-Man's allies."
+			                    }
 							]
 						},
 						{
@@ -4394,6 +4416,40 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: All attacks. ('during interruptions' only refers to the penalty to the Scope)"
+			                    }
+							]
+						},
+						{
+							"id": "q&a-orko-cosmic-storm",
+							"title": "Orko and Cosmic Storm",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Orko and Focus**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If Orko has a Focus and wants to use his **Cosmic Storm** spell. Is the focus used for Orko's **Traveler from Trolla** roll or the Cosmic storm dice roll?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: It's required to spend Focus the next time the character rolls dice. So yeah, It is not possible to avoid wasting it on Traveler from Trolla. Orko is potentially really powerful, but he can't make good use of Focus for attack rolls, and that's a weakness."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Cosmic Storm**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: Does a high number of Successes allow the Attacker to choose any one option, or choose a number of options with a success cost equal to total successes?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Only pick one. (Rulebook p.17: 'Only one effect from a weapon card is resolved during a single attack action...') Cosmic Storm overrides the other part of the rules '...and the player must resolve the effect that requires the greatest number of successes possible, but no more than the number the test provided.'"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Cosmic Storm overrides the other part of the rules '...and the player must resolve the effect that requires the greatest number of successes possible, but no more than the number the test provided.'"
 			                    }
 							]
 						},
@@ -4534,8 +4590,8 @@
 							]
 						},
 						{
-							"id": "q&a-shin-guards",
-							"title": "Shin Guards",
+							"id": "q&a-scorpia-scorpias-tail",
+							"title": "Scorpia and Scorpia's Tail",
 							"blocks": [
 								{
 									"type": "paragraph",
@@ -4544,6 +4600,24 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: By the wearer."
+								}
+							]
+						},
+						{
+							"id": "q&a-shin-guards",
+							"title": "Shin Guards",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Hunter Instinct Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Scorpia's skill lets her make a free move action towards an 'Endless horde' ally. I guess every step has to bring her closer to the target. Does she have to stop as soon as she reaches a hex adjacent to the ally or could she theoretically move to other hexes adjacent to the target if she had movement points left to get into a potentially better position?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Scorpia has to end the movement once she reaches the ally."
 								}
 							]
 						},
