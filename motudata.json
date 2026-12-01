@@ -5007,6 +5007,22 @@
 							"blocks": [
 								{
 									"type": "paragraph",
+									"text": "**Cold-Blooded Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Could Cold-Blooded skill allow Whiplash collect multiple focus tokens?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: He can't."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
 									"text": "**Electro Shocker Spear and Focus**"
 								},
 								{
@@ -13890,7 +13906,7 @@
             {
                 "name": "Herbal Suspension",
                 "ID": "I103",
-                "imageUrl": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1756650323/i102_ne6t6k.jpg",
+                "imageUrl": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1756650323/i103_xqwsy4.jpg",
                 "points": 1,
                 "unique": true,
                 "type": "Trinket",
