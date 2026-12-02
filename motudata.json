@@ -3889,6 +3889,24 @@
 							]
 						},
 						{
+							"id": "q&a-angella-angelic-sword",
+							"title": "Angella and Angelic Sword",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Selfless Leader Skill**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: Could Angella only use the Selfless Leader skill if it is her first action, or could she, for example, move first and then use the skkill to give someone the Regeneration buff?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: She can move first and then use this skill. She can use this skill just like any other (as long as she was activated with initiative 5 or lower)."
+			                    }
+							]
+						},
+						{
 							"id": "q&a-attack",
 							"title": "Attack",
 							"blocks": [
@@ -3911,6 +3929,36 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: All weapons must target enemies, unless otherwise stated in their description."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Attacking multiple targets**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If a model fires at multiple targets with the weapon such as Multi-cannon, does it have to turn each time into the direction of the new target?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: In theory, yes. In practice, you can face the last target as it is unlikely to cause any problems."
+			                    }
+							]
+						},
+						{
+							"id": "q&a-attacking-with-fists-no-weapon",
+							"title": "Attacking with Fists (no Melee Weapon equipped)",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "{Question}: Is a model allowed to attack with fists hands even if it is equipped with a Melee weapon? The question arose because attacking with fists might be better than using the Club if you activate the model early in the turn."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Unfortunately, only characters without a melee weapon can attack with their fists. (Rulebook p.17: **If a character does not have an equipped melee weapon, they can perform a melee attack using their fists**)"
 			                    }
 							]
 						},
@@ -3920,7 +3968,7 @@
 							"blocks": [
 								{
 									"type": "paragraph",
-									"text": "**Cover and Skills**"
+									"text": "**Receiving existing buffs or debuffs**"
 								},
 								{
 									"type": "paragraph",
@@ -4029,6 +4077,18 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: Yes, it does."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**No Slot equipment (does not use a weapon slot)**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: How exactly does equipment that doesn't use specific slots work? Do they still need a slot or are they additional items?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Those items are additional on top of already used slots. For example, a character with one ranged weapon slot can equip a Laser Pistol (which does not use a ranged weapon slot) and one additional ranged weapon. A character does not need to have a specific weapon slot in order to equip any 'no slot' weapon."
 			                    }
 							]
 						},
@@ -4198,6 +4258,22 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Glory Cards go o a different discard pile."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Glory cards side Missions**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: When going for the glory card side mission, you need to complete the action in the same turn, with the character you activated that turn or else you would fail the side mission? Or does it stay 'open' which will allow you to retry the mission?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: You need to complete it in the same turn."
 								}
 							]
 						},
@@ -4237,6 +4313,22 @@
 			                    },
 								{
 									"type": "paragraph",
+									"text": "**Focus, disengagement, and Attacks of Opportunity*"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If an engaged character that is about to move out of a hex is Focused, since the Attack of Opportunity occurs when the move is announced, any previously gained focus would be used to defend, and after the attack no focus could be gained, because the move was announced as action. is that correct?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Correct."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "-"
+			                    },
+								{
+									"type": "paragraph",
 									"text": "**Focus and Electronic Sword of Power / Calamity - Flamethrower*"
 			                    },
 								{
@@ -4246,7 +4338,75 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: No, they still need sixes."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Focus and Multiple Attacks**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If the caster is focused, do the possible consecutive attacks (from weapons such as Chain Lightning Spell) also get the focus bonus? Multi Cannon, for example, gets the focus bonus for every attack so my guess is Chain Lightning would, too."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: You are correct."
 			                    }
+							]
+						},
+						{
+							"id": "q&a-frosta-ice-spell",
+							"title": "Frosta and Ice Spell",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Freezing Rain Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Frosta's Freezing rain can only be used to alter the initiative of a card once by 2 points, right? She cannot spend 2 mana to alter it by 4 points."
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes, she can use it only once per card."
+								}
+							]
+						},
+						{
+							"id": "q&a-glimmer-beam-of-light",
+							"title": "Glimmer and Beam of Light",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Invisibility Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can Glimmer make herself invisible, or just her allies?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Just her allies. (Characters are never allied to themselves)"
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Beam of Light and Initiative**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: The 'Beam of light' card states: 'If Glimmer was activated with initiative 8 or higher, attacks with this spell cost 1 Action less (to a minimum of 0)', but Glimmer is always activated with an initiative of 10, so does in this case the initiative of the played card count? So she activates with a 10 but the spell is just cheaper when the card says 8 or higher?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: She can activate with an initiative of 10, but she doesn't have to. Also, sometimes she can use that spell before she activates, for example, during an overwatch."
+								}
 							]
 						},
 						{
@@ -4307,6 +4467,24 @@
 							]
 						},
 						{
+							"id": "q&a-interruptions",
+							"title": "Interruptions",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Interruptions and Active Skills**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: The rules for interruptions say that 'During an interruption, the interrupting character receives one AP. The interrupting character can perform move, attack, or use an active skill actions.' Active skills do not always cost an AP, some cost only mana. So with the 1 AP, can a character use one active skill only? Or can they use an active skill and may still have the AP left for either move or attack? It's the or in the description that confuses me. It sounds as if during an interruption it always costs 1 AP, no matter the actual cost."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: You use your active skills and move and/or attack for as long as you have AP to spend."
+			                    }
+							]
+						},
+						{
 							"id": "q&a-jet-pack",
 							"title": "Jet Pack",
 							"blocks": [
@@ -4347,6 +4525,62 @@
 								{
 									"type": "paragraph",
 									"text": "So, to use the horn, you pay two mana, you select one buff or debuff on a character in LOS within 16 inches (so, they could be any distance UP TO 16 inches away, which is a massive range), or any mark in LOS on the battlefield within 16 inches, you turn your character to face that target, and then the effect stays in play for an additional round."
+			                    }
+							]
+						},
+						{
+							"id": "q&a-man-e-faces-laser-gun",
+							"title": "Man-E-Faces and Laser Gun",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Wrap, Robot/Monster Face, and Laser Gun**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Wrap}: 'When this character is about to loose their Buff of Debuff, you can use this card to keep it.'"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Laser Gun}: 'At the end of the round, replace this weapon with Laser Gun (Human).'"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If I use the item **Wrap** on Man-E-faces to keep his special buff, does his weapon still change back at the end of the turn or does it stay in Robot or Monster mode?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Yes, his weapon does change anyway. This is a good combo because his standard weapon is awesome."
+			                    }
+							]
+						},
+						{
+							"id": "q&a-moss-man-nature-mace",
+							"title": "Moss Man and Nature Mace",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Nature Mace**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "Nature Mace: 'If at least one '1' is rolled during the attack test, flip this weapon face down after the attack or spend 2 Mana."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can I make rerolls to rolled '1's, so that this effect doesn't occur?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Yes, you check for '1's' after re-rolls and explosions."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can a face down flipped card get back into play somehow?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: No."
 			                    }
 							]
 						},
@@ -4416,6 +4650,24 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: All attacks. ('during interruptions' only refers to the penalty to the Scope)"
+			                    }
+							]
+						},
+						{
+							"id": "q&a-multi-cannon",
+							"title": "Multi-Cannon",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Attacking multiple targets**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If a model fires at multiple targets with Multi-cannon, does it have to turn each time into the direction of the new target?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: In theory, yes. In practice, you can face the last target as it is unlikely to cause any problems."
 			                    }
 							]
 						},
@@ -4494,6 +4746,22 @@
 										"This will trigger overwatch. In ruelebook we can read: 'Then, after a character moves, their model can be rotated to face any direction', so even when you rotate on the spot we assume that character made a 0 hex movement.",
 										"This won't trigger overwatch (before rotation character didn't make any movement)."
 									]
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Movement during Overwatch**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Does the movement have to be in a straight line or could you try to run around to get to the back of the enemy?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Every step must place the character at least 1 hex closer to the target. If there are two or more hexes available, you can choose which one to place your character on. In other words: you use the shortest possible route, so you can't run around the target to get their backs."
 								},
 								{
 									"type": "paragraph",
@@ -4604,6 +4872,80 @@
 							]
 						},
 						{
+							"id": "q&a-shadow-weaver-overwhelming-power",
+							"title": "Shadow Weaver and Overwhelming Power",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Mind Control Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{FAQ} When the enemy affected by the Shadow Weaver’s ‘Mind Control’ is performing a mandatory movement and has two or more valid hexes they can stand on, the player controlling that character chooses the final spot. \n **Remember!**: As a result of the ‘Mind Control’ skill, the targeted enemy interrupts Shadow Weaver. All standard interruption rules still apply. The player who controls the interrupting character can even play fate or glory cards to gain extra AP and perform additional actions. However, the mandatory move action always has to be performed as the first action in this interruption."
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: If she controls an enemy who is focused, does the target have to use their focus to run towards Shadow Weaver? My guess is that they don't have to, but could they use focus?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: The target can but doesn't have to use focus. However, it is quite unlikely that the character will have a focus at this point, as they must use it on a defense test against Miind Control."
+								}
+							]
+						},
+						{
+							"id": "q&a-she-ra-sword-of-protection",
+							"title": "She-Ra and Sword of Protection",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**One For All Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can She-Ra remove a buff from herself to get an extra attack die, right?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: No. (Characters are never allied to themselves)"
+								}
+							]
+						},
+						{
+							"id": "q&a-she-and-swift-wind",
+							"title": "She-Ra and Swift Wind",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Hero to the Rescue! Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Is it possble to use the move action without a target for the heal buff or is a target required?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes, she can move without a target. (event if she does not award Regeneration Buff)"
+								},
+								{
+									"type": "paragraph",
+									"text": "**She-Ra Ultimate Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can She-Ra with Swiftwind use She-Ras ultimate skill?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes, she can."
+								}
+							]
+						},
+						{
 							"id": "q&a-shin-guards",
 							"title": "Shin Guards",
 							"blocks": [
@@ -4632,6 +4974,18 @@
 								{
 									"type": "paragraph",
 									"text": "{Answer}: Weapons have abilities (not skills), so it does not require LOS."
+								},
+								{
+									"type": "paragraph",
+									"text": "**Summon Skill**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: When Skeletor uses his Summon skill, does he have to turn toward the position of the ally he wants to teleport, or towards the hex that the ally is teleported to? Or does he not have to turn at all?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: He has to turn towards the ally."
 								}
 							]
 						},
@@ -4695,6 +5049,22 @@
 										"**Line of Sight**: Rulebook p.25: 'If a skill refers to the character or a group of characters within a given range, all of those characters **have to be in line of sight** of the character that is resolving the skill.' **Whenever a skill refers to a character within a specific range, it requires LOS. In other cases, it does not.** For example, Man-At-Arms **Master Tactician** and Buzz-Off's **Hero in the Sky** doesn't specify a range, so they do not require LoS. Also, remember that **enemies in the rear arc of the character are still in that character's LoS**. Even if a character stands behind Scareglow, they still suffer the consequences of a **Fearsome Presence**. If there is a high obstacle between them, the character is safe.",
 										"**Facing**: Rulebook p.25: Some skills may require a target. For such an effect, the target must be in line of sight of the character that is resolving the skill, and that character must be rotated to face the target. This one is especially confusing. As a rule of thumb, whenever a skill requires you to choose a target, your character has to face that target. Skills like **Evil Master of Odors** or **Ramming Speed** work automatically. You do not choose their targets, so you don't have to change the character's facing."
 									]
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Active Skills and Engagement**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can active skills be used while a character is engaged? Such as Mer-Man's Freezing Ray or Tri-Klop's Gammavision?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: Yes, they can"
 								}
 							]
 						},
@@ -4742,6 +5112,24 @@
 									"type": "paragraph",
 									"text": "{Answer}: When Sorceress casts a spell attack during an interruption, this spell benefits from bonuses reserved for skill test. For example: **Golden Disk of Knowledge** (the character skill tests gain +1 die) will provide an extra die for that attack."
 								}
+							]
+						},
+						{
+							"id": "q&a-spear",
+							"title": "Spear",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "**Spear and Targeting**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: If a character is equipped with the spear it can attack an enemy two squares away from itself. Could it still do that if it is engaged with another enemy? And: Could A attack C with the spear, if B is between them?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Yes. In this case, A can attack C with the spear."
+			                    }
 							]
 						},
 						{
@@ -4941,6 +5329,22 @@
 										"No, teleporters (like any special terrain) for a purpose of movement use rules of high obstacles, so you can't end any movement on them.",
 										"No - As above, you can't stand on it."
 									]
+								},
+								{
+									"type": "paragraph",
+									"text": "-"
+								},
+								{
+									"type": "paragraph",
+									"text": "**Magic Forest**"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Question}: Can a character move over a Magic Forest the normal way, using three movement points?"
+								},
+								{
+									"type": "paragraph",
+									"text": "{Answer}: No, you have to use mana."
 								}
 							]
 						},
