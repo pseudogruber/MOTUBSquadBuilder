@@ -4521,6 +4521,22 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: Only the enemy is the interrupting character at that moment, so your character defence test have standard scope."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Are Interruptions part of Activations/Interruptions they interrupt**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: Example: Character activates with F22: During this activation, -1 Die for all attack tests., and makes a move that triggers an interruption. During interruption, do all attack tests suffer from -1 Die as well?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: It does not count for the interruption. While it happens during the activation phase, it is not part of that activation. (Interruptions are not part of interrupted activations or interruptions)"
 			                    }
 							]
 						},
