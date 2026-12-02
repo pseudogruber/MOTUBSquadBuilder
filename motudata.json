@@ -4481,6 +4481,46 @@
 								{
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: You use your active skills and move and/or attack for as long as you have AP to spend."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Interruptions and no Target abilities**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: 'All attacks or skills that target an enemy must target the interrupted character.' - Ok, so if I cast a spell that targets allies I can choose one in range. How is a spell like Motivational Speech working? It has no target at all. Is it even possible to cast during an interruption (only move/attack/active skill allowed)? It is no attack, no target."
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Similar to ally-targeted spells, if an attack (all spells are attacks) or skill requires no target (like Motivational Speech), you can use it normally."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "-"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "**Interrupting Interruptions**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: 'When the Sorceress uses her skill 'Telepatic Guide' and succeeds on the test, when is the interruption of her targeted ally taking place? Is it right then, resolving the skill, and then move on with the Sorceress? Essentially similar to Hordak's skill 'I Command You', where the ally interrupts him but targets the same enemy? Or do I finish my interruption with the sorceress and after that my other character takes their turn interrupting?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: The first option."
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: 'When my character is interrupting an enemy but then is also interrupted and attacked, what is the scope of my defense test? It is an interruption during an interruption. On page 23 in the rules it says 'All tests made by the interrupting character have their scope decreased by one.' Am I still an interrupting player at this time or does it only count for the enemy interrupting me right now?"
+			                    },
+								{
+			                    	"type": "paragraph",
+			                        "text": "{Answer}: Only the enemy is the interrupting character at that moment, so your character defence test have standard scope."
 			                    }
 							]
 						},
@@ -4500,6 +4540,33 @@
 			                    	"type": "paragraph",
 			                        "text": "{Answer}: No, you always use the base value."
 			                    }
+							]
+						},
+						{
+							"id": "q&a-leech-slug-armour",
+							"title": "Leech and Slug Armour",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "*Stuck to the Wall Skill**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: Is Leech's skill Stuck to the Wall considered a movement action? It says: 'Move over a portion of an adjacent high obstacle.' So does it trigger an attack of opportunity or an interruption from overwatch? Or is it just meant to place the character on a hex on the other side of a wall and could also be used during Leech's own interruption to escape? Does a portion in the skill description equal 1 hex or could it be more in some cases? When there is a platform, I assume you'd end up on the top elevation rather than below it or can it be used at all in that case?"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Answers}:"
+			                    },
+								{
+									"type": "orderedList",
+									"items": [
+										"Stuck to the Wall is an active skill, not a movement action. However, overwatches and attacks of opportunity are triggered by a 'move,' not a 'movement action,' so **Stuck to the Wall** will trigger them.",
+										"Stuck to the Wall can be used during interruption, as long as Leech moves closer to the interrupted character.",
+										"Yes, a portion of the high obstacles equals 1 hex.",
+										"You can end up on the top or below the platform."
+									]
+								}
 							]
 						},
 						{
@@ -4525,6 +4592,24 @@
 								{
 									"type": "paragraph",
 									"text": "So, to use the horn, you pay two mana, you select one buff or debuff on a character in LOS within 16 inches (so, they could be any distance UP TO 16 inches away, which is a massive range), or any mark in LOS on the battlefield within 16 inches, you turn your character to face that target, and then the effect stays in play for an additional round."
+			                    }
+							]
+						},
+						{
+							"id": "q&a-magic-wand",
+							"title": "Magic Wand",
+							"blocks": [
+								{
+									"type": "paragraph",
+									"text": "*Magic Wand and free Spell Attack Range**"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Question}: After an enemy is hit with Magic Wand, how is the range of the following spell handled? Some spells have less than 12\" range, some are only allowed in melee and others have special conditions like Moonless Night (hits all with a debuff). Are the required conditions or ranges overwritten by the wand?"
+			                    },
+								{
+									"type": "paragraph",
+									"text": "{Answer}: No, they are not. You cast that spell normally. You can't use the spell if the target is outside the range. If the spell doesn't require a target (Moonless Night), you can use it."
 			                    }
 							]
 						},
