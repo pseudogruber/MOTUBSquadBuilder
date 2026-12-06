@@ -12192,6 +12192,7 @@
                 "points": 3,
                 "diceModifier": "-",
                 "unique": true,
+				"type": "Melee",
                 "definition": "Before attacking, this character can remove Buff from themselves to gain 2 Dice.\n          1 Success: 1 Wound\n          3 Successes: 2 Wounds\n          5 Successes: 3 Wounds."
             },
             {
@@ -12201,6 +12202,7 @@
                 "points": 2,
                 "diceModifier": "-",
                 "unique": true,
+				"type": "Melee",
                 "definition": "Targets only this character. The target does not make a defense test. Can be used when this character is not engaged.\n          1 Success: Gain 1 Mana\n          3 Successes: Gain 1 Mana and 1 Buff\n          5 Successes: Gain 1 Mana, 1 Buff and a Focus."
             },
             {
@@ -12225,6 +12227,7 @@
                 "points": 2,
                 "diceModifier": "-",
                 "unique": true,
+				"type": "Melee",
                 "definition": "Attacks with this weapon loose 1 Die for each Mana on this character.\n          2 Success: 2 Wounds\n          4 Successes: 2 Wounds and a Knockdown debuff"
             },
             {
