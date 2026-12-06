@@ -347,7 +347,15 @@
             },
             {
                 "dataSource": "upgrades",
-                "label": "Equipment"
+                "label": "Equipment",
+				"filters": [
+					{
+						"kind": "child",
+						"dataSource": "upgrades",
+						"property": "type",
+						"label": "Type"
+					}
+				]
             },
 			{
                 "dataSource": "BasicEquipment",
