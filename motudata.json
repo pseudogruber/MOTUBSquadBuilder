@@ -3149,17 +3149,15 @@
                 },
                 {
                     "type": "paragraph",
-                    "text": "For a standard game, each player’s force cannot exceed 100 points."
-                }
-            ]
-        },
-        {
-            "id": "a-living-game",
-            "title": "A LIVING GAME",
-            "blocks": [
-                {
+                    "text": "For a standard game, each player’s force cannot exceed **100 points.**"
+                },
+				{
                     "type": "paragraph",
-                    "text": "As this game evolves and more content is created, this cost sheet may change to create better game balance. Pay attention to our motubattleground.com website to stay informed about updates to the cost tables and other exciting news about Masters of the Universe: Battleground."
+                    "text": "{A LIVING GAME}"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "{As this game evolves and more content is created, this cost sheet may change to create better game balance. Pay attention to our **motubattleground.com** website to stay informed about updates to the cost tables and other exciting news about Masters of the Universe: Battleground.}"
                 }
             ]
         },
@@ -3298,7 +3296,7 @@
             "alt": "Battleground terrain reference showing High Obstacle (4-hex piece), Mixed Height Obstacle (4-hex piece), Platform, Column (1-hex piece), High Obstacle (3-hex piece), Mixed Height Obstacle (3-hex piece), Low Obstacle, Ladder and Objective Token."
         }
     ]
-}
+},
 				{
                     "id": "faq",
                     "title": "FAQ",
