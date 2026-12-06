@@ -3307,7 +3307,7 @@
                         {
                             "id": "standard-setup-p4",
                             "title": "STANDARD SETUP",
-                            "page": 4,
+                            "page": "Battleground book p.4",
                             "blocks": [
                                 {
                                     "type": "orderedList",
