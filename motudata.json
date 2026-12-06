@@ -3222,14 +3222,16 @@
                     "type": "figure",
                     "asset": "Rulebook-character-equipment-slots-p3",
                     "alt": "Character card showing the icons that indicate the character’s equipment slots."
-                }
-            ]
-        },
-        {
-            "id": "duplicates-p3",
-            "title": "DUPLICATES",
-            "blocks": [
-                {
+                },
+				{
+                    "type": "paragraph",
+                    "text": "-"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "{Duplicates}"
+                },
+				{
                     "type": "paragraph",
                     "text": "A player’s force cannot have any duplicate equipment. If one character has a ‘Battle Harness’, a different character cannot equip another copy of ‘Battle Harness’."
                 }
