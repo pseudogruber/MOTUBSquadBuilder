@@ -333,22 +333,34 @@
 					}
 				]
 			},
+			{
+                "dataSource": "skills",
+                "label": "Skills"
+            },
             {
                 "dataSource": "upgrades",
-                "label": "Upgrades"
+                "label": "Equipment"
+            },
+			{
+                "dataSource": "basic-equipment",
+                "label": "Basic Equipment"
             },
 			{
 				"dataSource": "keywords",
 				"label": "Keywords"
 			},
 			{
-				"dataSource": "glorycards",
-				"label": "Glory Cards"
-			},
-            {
+                "dataSource": "q&a",
+                "label": "Q&A"
+            },
+			{
                 "dataSource": "fatecards",
                 "label": "Fate Cards"
-            }
+            },
+			{
+				"dataSource": "glorycards",
+				"label": "Glory Cards"
+			}
 		],
         "assets": {
             "faction_badge_MOTU": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1732735696/Icon_Faction_MOTU_xnrb1y.png",
