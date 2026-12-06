@@ -323,7 +323,7 @@
         "dataTabs": [
 			{
 				"dataSource": "characters",
-				"label": "Characters",
+				"label": "Heroes",
 				"filters": [
 					{
 						"kind": "child",
@@ -342,7 +342,7 @@
                 "label": "Equipment"
             },
 			{
-                "dataSource": "basic-equipment",
+                "dataSource": "BasicEquipment",
                 "label": "Basic Equipment"
             },
 			{
@@ -350,7 +350,7 @@
 				"label": "Keywords"
 			},
 			{
-                "dataSource": "q&a",
+                "dataSource": "q&a-official",
                 "label": "Q&A"
             },
 			{
