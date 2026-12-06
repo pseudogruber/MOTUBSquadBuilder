@@ -16185,7 +16185,7 @@
                     "Fly Away",
                     "Telekinesis"
                 ],
-                "BasicEquipment": [
+				"BasicEquipment": [
                     "Mispronounced Spell"
                 ],
                 "points": 23,
@@ -16222,7 +16222,7 @@
                     "I'm with you",
                     "Tides of Power"
                 ],
-                "BasicEquipment": [
+				"BasicEquipment": [
                     "Telepathy"
                 ],
                 "points": 14,
@@ -16233,7 +16233,10 @@
                 "perception": 3,
                 "strength": 3,
                 "standardspeed": 5,
-                "focusedspeed": 8
+                "focusedspeed": 8,
+				"unavailableWith": [
+                    "Mermista (Human Version)"
+                ]
             },
             {
                 "name": "Mermista (Human Version)",
@@ -16270,7 +16273,10 @@
                 "perception": 2,
                 "strength": 4,
                 "standardspeed": 5,
-                "focusedspeed": 8
+                "focusedspeed": 8,
+				"unavailableWith": [
+                    "Mermista (Mermaid Version)"
+                ]
             },
             {
                 "name": "Loo-Kee",
