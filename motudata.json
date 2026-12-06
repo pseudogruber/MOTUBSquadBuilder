@@ -86,6 +86,10 @@
             "propertyName": "BasicEquipment",
             "label": "Basic Equipment",
             "dataSource": "keywords"
+        },
+		{
+            "propertyName": "stats",
+            "label": "Stats"
         }
     ],
     "elements": [
@@ -322,14 +326,18 @@
     "encyclopedia": {
         "dataTabs": [
 			{
+				"dataSource": "keywords",
+				"label": "Keywords"
+			},
+			{
 				"dataSource": "characters",
 				"label": "Heroes",
 				"filters": [
 					{
 						"kind": "child",
-						"dataSource": "keywords",
-						"property": "specialRules",
-						"label": "Special Rule"
+						"dataSource": "factions",
+						"property": "factions",
+						"label": "Faction"
 					}
 				]
 			},
@@ -345,10 +353,6 @@
                 "dataSource": "BasicEquipment",
                 "label": "Basic Equipment"
             },
-			{
-				"dataSource": "keywords",
-				"label": "Keywords"
-			},
 			{
                 "dataSource": "q&a-official",
                 "label": "Q&A"
