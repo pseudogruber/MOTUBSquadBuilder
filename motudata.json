@@ -3327,18 +3327,6 @@
                     ]
                 },
                 {
-                    "id": "battleground-terrain-bb-p4",
-                    "title": "BATTLEGROUND TERRAIN",
-                    "page": 4,
-                    "blocks": [
-                        {
-                            "type": "figure",
-                            "asset": "Rulebook-battleground-terrain-key-p4",
-                            "alt": "Battleground terrain reference showing High Obstacle (4-hex piece), Mixed Height Obstacle (4-hex piece), Platform, Column (1-hex piece), High Obstacle (3-hex piece), Mixed Height Obstacle (3-hex piece), Low Obstacle, Ladder and Objective Token."
-                        }
-                    ]
-                },
-                {
                     "id": "faq",
                     "title": "FAQ",
                     "blocks": [
