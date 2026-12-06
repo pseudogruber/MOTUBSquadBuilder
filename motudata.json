@@ -1286,6 +1286,10 @@
                                 },
                                 {
                                     "type": "paragraph",
+                                    "text": "-"
+                                },
+                                {
+                                    "type": "paragraph",
                                     "text": "**CLAIM OBJECTIVE TOKENS**"
                                 },
                                 {
@@ -1306,11 +1310,19 @@
                                 },
                                 {
                                     "type": "paragraph",
+                                    "text": "-"
+                                },
+                                {
+                                    "type": "paragraph",
                                     "text": "**CLEAR TOKENS**"
                                 },
                                 {
                                     "type": "paragraph",
                                     "text": "Players remove all the buff, debuff, and mark tokens from the table. See ‘Buffs and Debuffs’ on page 24 and ‘Marks’ on page 25."
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "text": "-"
                                 },
                                 {
                                     "type": "paragraph",
@@ -1367,6 +1379,10 @@
                                 {
                                     "type": "paragraph",
                                     "text": "Additionally, if both players agree, they can choose to end the game in a draw at any time. Similarly, a player can forfeit a game at any time, making their opponent the winner."
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "text": "-"
                                 },
                                 {
                                     "type": "paragraph",
