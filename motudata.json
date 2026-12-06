@@ -391,7 +391,11 @@
 			"Rulebook_Terrain_Endless_Garbage_Pile_w9-p2": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1795456877/Rulebook_01_Basic_Concepts_07_Terrain_Rulebook_Terrain_Endless_Garbage_Pile_w9-p2_nwo05x.png",
 			"Rulebook_Terrain_Preternian_Heroes_low_obstacles-w10-p4": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1795456882/Rulebook_01_Basic_Concepts_07_Terrain_Rulebook_Terrain_Preternian_Heroes_low_obstacles-w10-p4_euyjxi.png",
 			"Rulebook_Terrain_Wave_11_crystal_walls-w11-p2": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1795456868/Rulebook_01_Basic_Concepts_07_Terrain_Rulebook_Terrain_Wave_11_crystal_walls-w11-p2_sklgl6.png",
-			"Rulebook_standard-and-false-marks_w8-p5": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1795462643/Rulebook_06_ADDITIONAL_RULES_06_Skills_02_standard-and-false-marks_w8-p5_x13hrz.png"
+			"Rulebook_standard-and-false-marks_w8-p5": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1795462643/Rulebook_06_ADDITIONAL_RULES_06_Skills_02_standard-and-false-marks_w8-p5_x13hrz.png",
+			"Rulebook-faction-symbols-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558559/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_01_faction-symbols-p3_auxyu6.png",
+			"Rulebook-basic-equipment-character-card-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558559/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_02_basic-equipment-character-card-p3_fertio.png",
+			"Rulebook-iconic-symbol-weapon-card-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558558/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_03_iconic-symbol-weapon-card-p3_ktohin.png",
+			"Rulebook-character-equipment-slots-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558560/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_04_character-equipment-slots-p3_h97mxz.png"
         },
         "rulebook": {
             "title": "Rulebook",
@@ -3171,7 +3175,7 @@
                 },
                 {
                     "type": "figure",
-                    "asset": "faction-symbols-p3",
+                    "asset": "Rulebook-faction-symbols-p3",
                     "alt": "Faction symbols for Masters of the Universe and Evil Warriors."
                 },
                 {
@@ -3198,7 +3202,7 @@
                 },
                 {
                     "type": "figure",
-                    "asset": "basic-equipment-character-card-p3",
+                    "asset": "Rulebook-basic-equipment-character-card-p3",
                     "alt": "Character card showing He-Man and the Sword of Power, labelled as Basic Equipment."
                 },
                 {
@@ -3207,7 +3211,7 @@
                 },
                 {
                     "type": "figure",
-                    "asset": "iconic-symbol-weapon-card-p3",
+                    "asset": "Rulebook-iconic-symbol-weapon-card-p3",
                     "alt": "Weapon card for the Sword of Power, with the iconic symbol highlighted."
                 },
                 {
@@ -3216,7 +3220,7 @@
                 },
                 {
                     "type": "figure",
-                    "asset": "character-equipment-slots-p3",
+                    "asset": "Rulebook-character-equipment-slots-p3",
                     "alt": "Character card showing the icons that indicate the character’s equipment slots."
                 }
             ]
