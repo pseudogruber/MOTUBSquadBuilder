@@ -395,7 +395,8 @@
 			"Rulebook-faction-symbols-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558559/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_01_faction-symbols-p3_auxyu6.png",
 			"Rulebook-basic-equipment-character-card-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558559/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_02_basic-equipment-character-card-p3_fertio.png",
 			"Rulebook-iconic-symbol-weapon-card-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558558/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_03_iconic-symbol-weapon-card-p3_ktohin.png",
-			"Rulebook-character-equipment-slots-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558560/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_04_character-equipment-slots-p3_h97mxz.png"
+			"Rulebook-character-equipment-slots-p3": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796558560/Rulebook_08_PREPARING-FOR-BATTLE_01_BUILDING-A-FORCE_04_character-equipment-slots-p3_h97mxz.png",
+			"Rulebook-battleground-terrain-key-p4": "https://res.cloudinary.com/dd4tahvkt/image/upload/v1796559751/Rulebook_08_BATTLEGROUND-TERRAIN_01_battleground-terrain-key-p4_jd07ny.png"
         },
         "rulebook": {
             "title": "Rulebook",
@@ -3139,7 +3140,7 @@
                     ]
                 },
 				{
-    "id": "preparing-for-battle-p3-4",
+    "id": "preparing-for-battle-bb-p3",
     "title": "PREPARING FOR BATTLE",
     "page": "Battleground book p.3",
     "sections": [
@@ -3272,6 +3273,26 @@
                     ]
                 }
             ]
+        },
+		{
+            "id": "standard-setup-p4",
+            "title": "STANDARD SETUP",
+			"page": 4,
+            "blocks": [
+                {
+		            "type": "orderedList",
+		            "items": [
+		                "**Place Game Board:** Place the battleground game board (25 hexes long by 30 hexes wide) between both players. Leave space on each side of the board for character cards, items, and fate decks.",
+		                "**Choose the First Player:** Both players roll a die, rerolling ties until one player has rolled higher than the other. The player who rolled highest chooses the first player. The first player breaks ties for initiative for the remainder of the game.",
+		                "**Prepare Battleground:** The second player chooses a battleground (found on pages 5–9). Then both players place the terrain and fixed objective tokens as depicted.",
+		                "**Choose Deployment Zone:** The first player chooses one of the deployment zones as their own. Their opponent is assigned the other deployment zone. Deployment zones are depicted by the greyed out areas on opposite sides of the battleground map.",
+		                "**Place Objective Tokens:** Starting with the first player and then alternating turns. Unless the battleground rules specify otherwise, each player places one objective token until four additional objective tokens (two per player) are placed. Each player must place one of their objective tokens in their own deployment zone and one in their opponent’s deployment zone. Each objective token must be at least three hexes from any edge and six hexes from any other objective token.",
+		                "**Draw Fate Cards:** Each player shuffles their opponent’s deck. Then, each player draws five fate cards from their fate deck. A player can discard any number of those cards and draw the same number of new cards from the top of the deck. Discarded cards are reshuffled back into their fate deck.",
+		                "**Draw Glory Cards:** Each player shuffles their opponent’s deck. Then, each player draws three glory cards from their glory deck. Each player chooses two cards to keep and discards the other.",
+		                "**Deploy Force:** Starting with the first player, and alternating turns, each player places one model into their deployment zone. Players continue this process until both players have deployed all of their characters."
+		            ]
+        		}
+            ]
         }
     ]
 },
@@ -3302,7 +3323,7 @@
     "blocks": [
         {
             "type": "figure",
-            "asset": "battleground-terrain-key-p4",
+            "asset": "Rulebook-battleground-terrain-key-p4",
             "alt": "Battleground terrain reference showing High Obstacle (4-hex piece), Mixed Height Obstacle (4-hex piece), Platform, Column (1-hex piece), High Obstacle (3-hex piece), Mixed Height Obstacle (3-hex piece), Low Obstacle, Ladder and Objective Token."
         }
     ]
