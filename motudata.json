@@ -3162,6 +3162,82 @@
 				{
                     "type": "paragraph",
                     "text": "{As this game evolves and more content is created, this cost sheet may change to create better game balance. Pay attention to our **motubattleground.com** website to stay informed about updates to the cost tables and other exciting news about Masters of the Universe: Battleground.}"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "-"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "**CHOOSEING CHARACTERS**"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "When building a force, each character a player chooses must be from the same faction. And only one copy of a character can be included in a force, even if the character has multiple models or versions."
+                },
+                {
+                    "type": "figure",
+                    "asset": "Rulebook-faction-symbols-p3",
+                    "alt": "Faction symbols for Masters of the Universe and Evil Warriors."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "There are no restrictions as to the number of characters a player can have, but the total cost of a force cannot exceed 100 points."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Two forces that belong to the same faction can fight each other."
+                },
+				{
+                    "type": "paragraph",
+                    "text": "-"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "**CHOOSEING EQUIPMENT**"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "Each character has a piece of basic equipment that is presented on the back of their character card."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Every item increases the cost of the character, including basic equipment. A character does not have to equip their basic equipment unless stated otherwise."
+                },
+                {
+                    "type": "figure",
+                    "asset": "Rulebook-basic-equipment-character-card-p3",
+                    "alt": "Character card showing He-Man and the Sword of Power, labelled as Basic Equipment."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Each piece of basic equipment is iconic, which is indicated by a symbol on the card. No character can equip a piece of iconic equipment unless it is their basic equipment. For example, only He-Man can equip the ‘Sword of Power’."
+                },
+                {
+                    "type": "figure",
+                    "asset": "Rulebook-iconic-symbol-weapon-card-p3",
+                    "alt": "Weapon card for the Sword of Power, with the iconic symbol highlighted."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "A player must pay for any equipment using the appropriate costs on the cost sheet. The amount of equipment that each character can equip is restricted. The back of each character’s card has a list of icons, which indicate the number of and type of equipment slots a character has. A character’s basic equipment counts towards this restriction."
+                },
+                {
+                    "type": "figure",
+                    "asset": "Rulebook-character-equipment-slots-p3",
+                    "alt": "Character card showing the icons that indicate the character’s equipment slots."
+                },
+				{
+                    "type": "paragraph",
+                    "text": "-"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "{Duplicates}"
+                },
+				{
+                    "type": "paragraph",
+                    "text": "A player’s force cannot have any duplicate equipment. If one character has a ‘Battle Harness’, a different character cannot equip another copy of ‘Battle Harness’."
                 }
             ]
         },
