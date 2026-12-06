@@ -640,7 +640,7 @@
                 },
                 {
                     "id": "basic-concepts",
-                    "title": "Basic Concepts",
+                    "title": "BASIC CONCEPTS",
                     "page": 6,
                     "blocks": [
                         {
@@ -1058,7 +1058,7 @@
                     "sections": [
                         {
                             "id": "preparation-phase",
-                            "title": "PREPARATION PHASE",
+                            "title": "Preparation Phase",
                             "page": 10,
                             "blocks": [
                                 {
@@ -1073,7 +1073,7 @@
                         },
                         {
                             "id": "activation-phase",
-                            "title": "ACTIVATION PHASE",
+                            "title": "Activation Phase",
                             "page": 10,
                             "blocks": [
                                 {
@@ -1240,7 +1240,7 @@
                         },
                         {
                             "id": "clean-up-phase-p11-12",
-                            "title": "CLEAN-UP PHASE",
+                            "title": "Clean-Up Phase",
                             "page": 11,
                             "blocks": [
                                 {
@@ -3176,7 +3176,7 @@
                     "sections": [
                         {
                             "id": "building-a-force",
-                            "title": "BUILDING A FORCE",
+                            "title": "Building a Force",
                             "blocks": [
                                 {
                                     "type": "paragraph",
@@ -3274,7 +3274,7 @@
                         },
                         {
                             "id": "building-decks-p3",
-                            "title": "BUILDING DECKS",
+                            "title": "Building Decks",
                             "blocks": [
                                 {
                                     "type": "paragraph",
@@ -3284,7 +3284,7 @@
                             "sections": [
                                 {
                                     "id": "fate-decks-p3",
-                                    "title": "FATE DECKS",
+                                    "title": "Fate Decks",
                                     "blocks": [
                                         {
                                             "type": "paragraph",
@@ -3294,7 +3294,7 @@
                                 },
                                 {
                                     "id": "glory-decks-p3",
-                                    "title": "GLORY DECKS",
+                                    "title": "Glory Decks",
                                     "blocks": [
                                         {
                                             "type": "paragraph",
@@ -3306,7 +3306,7 @@
                         },
                         {
                             "id": "standard-setup-p4",
-                            "title": "STANDARD SETUP",
+                            "title": "Standard Setup",
                             "page": "Battleground book p.4",
                             "blocks": [
                                 {
