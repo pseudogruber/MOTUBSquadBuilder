@@ -1096,6 +1096,10 @@
                                 },
                                 {
                                     "type": "paragraph",
+                                    "text": "-"
+                                },
+                                {
+                                    "type": "paragraph",
                                     "text": "**SELECT CARDS**"
                                 },
                                 {
@@ -1117,6 +1121,10 @@
                                 },
                                 {
                                     "type": "paragraph",
+                                    "text": "-"
+                                },
+                                {
+                                    "type": "paragraph",
                                     "text": "**ACTIVATE CHARACTER**"
                                 },
                                 {
@@ -1135,6 +1143,10 @@
                                 {
                                     "type": "paragraph",
                                     "text": "The last character activated by a player in any given round cannot be activated as that player's first character during their next round. Players ignore this rule if they have only one character remaining."
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "text": "-"
                                 },
                                 {
                                     "type": "paragraph",
@@ -1177,6 +1189,10 @@
                                 },
                                 {
                                     "type": "paragraph",
+                                    "text": "-"
+                                },
+                                {
+                                    "type": "paragraph",
                                     "text": "**PERFORM ACTIONS**"
                                 },
                                 {
@@ -1210,6 +1226,10 @@
                                 {
                                     "type": "paragraph",
                                     "text": "Before or after performing any action, the active player can play additional fate and glory cards to gain extra bonuses. For every fate or glory card played, the active character can choose either bonus."
+                                },
+                                {
+                                    "type": "paragraph",
+                                    "text": "-"
                                 },
                                 {
                                     "type": "paragraph",
