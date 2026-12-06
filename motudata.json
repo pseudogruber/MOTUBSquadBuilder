@@ -3135,6 +3135,171 @@
                     ]
                 },
 				{
+    "id": "preparing-for-battle-p3-4",
+    "title": "PREPARING FOR BATTLE",
+    "page": "Battleground book p.3",
+    "sections": [
+        {
+            "id": "building-a-force",
+            "title": "BUILDING A FORCE",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "A player’s force consists of characters and their equipment. Each character and piece of equipment has an associated cost, which is found on the cost sheet that is included in this book."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "For a standard game, each player’s force cannot exceed 100 points."
+                }
+            ]
+        },
+        {
+            "id": "a-living-game",
+            "title": "A LIVING GAME",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "As this game evolves and more content is created, this cost sheet may change to create better game balance. Pay attention to our motubattleground.com website to stay informed about updates to the cost tables and other exciting news about Masters of the Universe: Battleground."
+                }
+            ]
+        },
+        {
+            "id": "choosing-characters-p3",
+            "title": "CHOOSING CHARACTERS",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "When building a force, each character a player chooses must be from the same faction. And only one copy of a character can be included in a force, even if the character has multiple models or versions."
+                },
+                {
+                    "type": "figure",
+                    "asset": "faction-symbols-p3",
+                    "alt": "Faction symbols for Masters of the Universe and Evil Warriors."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "There are no restrictions as to the number of characters a player can have, but the total cost of a force cannot exceed 100 points."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Two forces that belong to the same faction can fight each other."
+                }
+            ]
+        },
+        {
+            "id": "choosing-equipment-p3",
+            "title": "CHOOSING EQUIPMENT",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "Each character has a piece of basic equipment that is presented on the back of their character card."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Every item increases the cost of the character, including basic equipment. A character does not have to equip their basic equipment unless stated otherwise."
+                },
+                {
+                    "type": "figure",
+                    "asset": "basic-equipment-character-card-p3",
+                    "alt": "Character card showing He-Man and the Sword of Power, labelled as Basic Equipment."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Each piece of basic equipment is iconic, which is indicated by a symbol on the card. No character can equip a piece of iconic equipment unless it is their basic equipment. For example, only He-Man can equip the ‘Sword of Power’."
+                },
+                {
+                    "type": "figure",
+                    "asset": "iconic-symbol-weapon-card-p3",
+                    "alt": "Weapon card for the Sword of Power, with the iconic symbol highlighted."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "A player must pay for any equipment using the appropriate costs on the cost sheet. The amount of equipment that each character can equip is restricted. The back of each character’s card has a list of icons, which indicate the number of and type of equipment slots a character has. A character’s basic equipment counts towards this restriction."
+                },
+                {
+                    "type": "figure",
+                    "asset": "character-equipment-slots-p3",
+                    "alt": "Character card showing the icons that indicate the character’s equipment slots."
+                }
+            ]
+        },
+        {
+            "id": "duplicates-p3",
+            "title": "DUPLICATES",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "A player’s force cannot have any duplicate equipment. If one character has a ‘Battle Harness’, a different character cannot equip another copy of ‘Battle Harness’."
+                }
+            ]
+        },
+        {
+            "id": "building-decks-p3",
+            "title": "BUILDING DECKS",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "Each player must build a fate deck and a glory deck."
+                }
+            ],
+            "sections": [
+                {
+                    "id": "fate-decks-p3",
+                    "title": "FATE DECKS",
+                    "blocks": [
+                        {
+                            "type": "paragraph",
+                            "text": "Each player’s fate deck must contain exactly 20 fate cards with no duplicates. A player can choose from among all the available cards, even cards that contain the opponent’s faction icon—those icons are only used for the first game experience."
+                        }
+                    ]
+                },
+                {
+                    "id": "glory-decks-p3",
+                    "title": "GLORY DECKS",
+                    "blocks": [
+                        {
+                            "type": "paragraph",
+                            "text": "Each player’s glory deck must contain 9 glory cards with no duplicates. A player can choose from among all the available cards, even cards that contain the opponent’s faction icon—those icons are only used for the first game experience."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+},
+{
+    "id": "standard-setup-p4",
+    "title": "STANDARD SETUP",
+    "page": 4,
+    "blocks": [
+        {
+            "type": "orderedList",
+            "items": [
+                "**Place Game Board:** Place the battleground game board (25 hexes long by 30 hexes wide) between both players. Leave space on each side of the board for character cards, items, and fate decks.",
+                "**Choose the First Player:** Both players roll a die, rerolling ties until one player has rolled higher than the other. The player who rolled highest chooses the first player. The first player breaks ties for initiative for the remainder of the game.",
+                "**Prepare Battleground:** The second player chooses a battleground (found on pages 5–9). Then both players place the terrain and fixed objective tokens as depicted.",
+                "**Choose Deployment Zone:** The first player chooses one of the deployment zones as their own. Their opponent is assigned the other deployment zone. Deployment zones are depicted by the greyed out areas on opposite sides of the battleground map.",
+                "**Place Objective Tokens:** Starting with the first player and then alternating turns. Unless the battleground rules specify otherwise, each player places one objective token until four additional objective tokens (two per player) are placed. Each player must place one of their objective tokens in their own deployment zone and one in their opponent’s deployment zone. Each objective token must be at least three hexes from any edge and six hexes from any other objective token.",
+                "**Draw Fate Cards:** Each player shuffles their opponent’s deck. Then, each player draws five fate cards from their fate deck. A player can discard any number of those cards and draw the same number of new cards from the top of the deck. Discarded cards are reshuffled back into their fate deck.",
+                "**Draw Glory Cards:** Each player shuffles their opponent’s deck. Then, each player draws three glory cards from their glory deck. Each player chooses two cards to keep and discards the other.",
+                "**Deploy Force:** Starting with the first player, and alternating turns, each player places one model into their deployment zone. Players continue this process until both players have deployed all of their characters."
+            ]
+        }
+    ]
+},
+{
+    "id": "battleground-terrain-p4",
+    "title": "BATTLEGROUND TERRAIN",
+    "page": 4,
+    "blocks": [
+        {
+            "type": "figure",
+            "asset": "battleground-terrain-key-p4",
+            "alt": "Battleground terrain reference showing High Obstacle (4-hex piece), Mixed Height Obstacle (4-hex piece), Platform, Column (1-hex piece), High Obstacle (3-hex piece), Mixed Height Obstacle (3-hex piece), Low Obstacle, Ladder and Objective Token."
+        }
+    ]
+}
+				{
                     "id": "faq",
                     "title": "FAQ",
                     "blocks": [
